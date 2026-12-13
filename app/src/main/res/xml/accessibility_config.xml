@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  flagReportViewIds 提供资源 ID，供规则匹配和危险控件检查使用。
+  flagRetrieveInteractiveWindows 提供交互窗口列表，供广告观察及上层遮挡检查使用。
+
+  isAccessibilityTool 显式声明为 false：净手用无障碍接口替用户点"跳过/关闭"，
+  不是为残障用户提供的辅助工具。声明为 true 会关掉 Android 12+ 的系统隐私提示，
+  那是政策层面的虚假声明；这类提示应当保留。
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:description="@string/accessibility_description"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewScrolled"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagIncludeNotImportantViews|flagReportViewIds|flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:isAccessibilityTool="false"
+    android:notificationTimeout="100"
+    tools:targetApi="31" />

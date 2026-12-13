@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">净手</string>
+    <string name="accessibility_description">净手无障碍服务：识别并尝试跳过开屏广告、关闭弹窗广告。</string>
+    <string name="accessibility_app_control_hint">净手目前是开发测试版，部分手机可能限制其无障碍服务。若无法开启，请到系统的安全中心或应用管控中解除对净手的限制，再返回重试。</string>
+
+    <!-- Foreground service -->
+    <string name="fg_service_channel_name">净手守护</string>
+    <string name="fg_service_channel_desc">广告跳过与弹窗关闭正在运行中</string>
+    <string name="fg_service_title">净手守护运行中</string>
+    <string name="fg_service_text">已发出 %1$d 次广告操作</string>
+
+    <!-- Stats -->
+    <string name="stats_today">今日记录</string>
+    <string name="stats_ad_blocked">广告操作已发出</string>
+    <string name="stats_trend_title">近 7 日操作趋势</string>
+    <string name="stats_top_apps_title">操作 App Top 3</string>
+    <string name="stats_ad_target_gone">复核时未再发现目标 %1$d 次（不能单独证明广告由净手关闭）</string>
+
+</resources>

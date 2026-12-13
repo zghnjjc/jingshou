@@ -1,0 +1,24 @@
+# Gradle / Android 构建产物
+.gradle/
+build/
+app/build/
+.kotlin/
+captures/
+
+# 本地环境与签名密钥
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# 本地私有工作与数据目录
+.local/
+
+# IDE 与调试文件
+.idea/
+*.iml
+*.hprof
+
+# 系统文件
+.DS_Store
+Thumbs.db
